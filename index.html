@@ -6,42 +6,85 @@
       name="viewport"
       content="width=device-width, initial-scale=1, shrink-to-fit=no"
     />
-    <meta name="description" content="" />
-    <meta name="author" content="" />
+    <meta
+      name="description"
+      content="Muhammad Allayarov - DevOps & Full-stack Software Engineer. Resume, projects, experience and skills."
+    />
+    <meta name="author" content="Muhammad Allayarov" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Muhammad Allayarov | Resume" />
+    <meta
+      property="og:title"
+      content="Muhammad Allayarov — DevOps &amp; Full-stack Engineer"
+    />
+    <meta
+      property="og:description"
+      content="1+ year of commercial DevOps experience (Kubernetes, GitOps, CI/CD) plus full-stack development with FastAPI/Django and SvelteKit. Hackathon prize-winner."
+    />
+    <meta property="og:url" content="https://muhammaduss.github.io/resume/" />
+    <meta
+      property="og:image"
+      content="https://muhammaduss.github.io/resume/assets/img/pfp.jpg"
+    />
+    <meta property="og:image:alt" content="Muhammad Allayarov" />
+    <meta name="twitter:card" content="summary" />
     <title>Muhammad Allayarov | Resume</title>
     <link
       rel="icon"
       type="image/x-icon"
       href="assets/img/reshot-icon-resume-RK2HTZ6GUA.svg"
     />
-    <!-- Font Awesome icons (free version)-->
-    <script
-      src="https://use.fontawesome.com/releases/v6.3.0/js/all.js"
-      crossorigin="anonymous"
-    ></script>
-    <!-- Google fonts-->
     <link
-      href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700"
-      rel="stylesheet"
-      type="text/css"
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      crossorigin
+      href="assets/fonts/google/saira-extra-condensed-500-latin.woff2"
     />
     <link
-      href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i"
-      rel="stylesheet"
-      type="text/css"
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      crossorigin
+      href="assets/fonts/google/saira-extra-condensed-700-latin.woff2"
     />
-
     <link
-      rel="stylesheet"
-      type="text/css"
-      href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      crossorigin
+      href="assets/fonts/google/muli-400-latin.woff2"
     />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      crossorigin
+      href="assets/fontawesome/webfonts/fa-solid-900.woff2"
+    />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      crossorigin
+      href="assets/fontawesome/webfonts/fa-brands-400.woff2"
+    />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      crossorigin
+      href="assets/devicon/fonts/devicon.min.woff2"
+    />
+    <link href="css/fonts.css" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/fontawesome/css/all.min.css" />
+    <link rel="stylesheet" href="assets/devicon/css/devicon.min.css" />
 
     <!-- Core theme CSS (includes Bootstrap)-->
     <link href="css/styles.css" rel="stylesheet" />
     <style>
       .btn-pdf {
-        background-color: #e63946;
+        background-color: #bd5d38;
         color: white;
         border: none;
         padding: 0.5rem 1rem;
@@ -49,12 +92,54 @@
         transition: all 0.3s ease;
       }
       .btn-pdf:hover {
-        background-color: #c1121f;
+        background-color: #9d4a26;
         color: white;
         transform: translateY(-2px);
       }
       .pdf-icon {
         margin-right: 0.5rem;
+      }
+      .social-icons .social-icon {
+        text-decoration: none;
+      }
+      .hero-contact {
+        font-size: 1.05rem;
+        color: #6c757d;
+      }
+      .hero-contact i {
+        color: var(--bs-primary);
+        width: 1.25rem;
+        text-align: center;
+      }
+      #projects summary {
+        cursor: pointer;
+        font-weight: 600;
+        color: var(--bs-primary);
+        margin-bottom: 0.5rem;
+        list-style: none;
+      }
+      #projects summary::-webkit-details-marker {
+        display: none;
+      }
+      #projects summary .fa-chevron-down {
+        font-size: 0.8em;
+        transition: transform 0.2s ease;
+      }
+      #projects details[open] summary .fa-chevron-down {
+        transform: rotate(180deg);
+      }
+      /* About: pin the links + PDF block to the bottom of the first screen */
+      #about .resume-section-content {
+        display: flex;
+        flex-direction: column;
+        align-self: stretch;
+      }
+      #about .resume-section-content > :first-child {
+        margin-top: auto;
+      }
+      .about-actions {
+        margin-top: auto;
+        padding-top: 2rem;
       }
     </style>
   </head>
@@ -70,7 +155,7 @@
           ><img
             class="img-fluid img-profile rounded-circle mx-auto mb-2"
             src="assets/img/pfp.jpg"
-            alt="..."
+            alt="profile photo"
         /></span>
       </a>
       <button
@@ -106,13 +191,13 @@
             <a class="nav-link js-scroll-trigger" href="#projects">Projects</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#interests"
-              >Interests</a
+            <a class="nav-link js-scroll-trigger" href="#hackathons"
+              >Hackathons</a
             >
           </li>
           <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#hackathons"
-              >Hackathons</a
+            <a class="nav-link js-scroll-trigger" href="#interests"
+              >Interests</a
             >
           </li>
         </ul>
@@ -127,44 +212,84 @@
             Muhammad
             <span class="text-primary">Allayarov</span>
           </h1>
-          <h3 class="mb-3">Software Engineer</h3>
-          <div class="subheading">
-            available to work from: Innopolis, Russia · Kazan, Russia · Remotely
-          </div>
-          <div class="subheading mb-5">+7 (965) 625-08-44 | UTC+3</div>
-          <p class="lead mb-5">
-            <b>DevOps | Backend</b>. Can do a little frontend, less UX/UI design
+          <h3 class="mb-3">DevOps &amp; Full-stack Software Engineer</h3>
+          <p class="lead mb-3">
+            Building cloud-native infrastructure and end-to-end applications —
+            from code to testing and deployment. Have 1+ year commercial
+            experience as a DevOps engineer. Bachelor Degree in Computer
+            Science. Active hackathons participant.
           </p>
-          <div class="social-icons mb-4">
-            <a
-              class="social-icon"
-              href="https://github.com/muhammaduss"
-              target="_blank"
-              ><i class="fab fa-github"></i
-            ></a>
-            <a
-              class="social-icon"
-              href="https://t.me/muhammaduss"
-              target="_blank"
-              ><i class="fab fa-telegram"></i
-            ></a>
-            <a
-              class="social-icon"
-              href="https://vk.com/id379296400"
-              target="_blank"
-              ><i class="fab fa-vk"></i
-            ></a>
-            <a class="social-icon" href="mailto:allayarovmsh@gmail.com"
-              ><i class="fa-solid fa-envelope"></i
-            ></a>
+          <div class="hero-contact mb-3">
+            <div class="mb-1">
+              <i class="fas fa-location-dot me-2"></i>
+              Innopolis · Kazan — office · hybrid · remote
+            </div>
+            <div class="mb-1">
+              <i class="fas fa-plane-departure me-2"></i>
+              Ready to relocate to Moscow, Saint Petersburg
+            </div>
+            <div>
+              <i class="fas fa-phone me-2"></i>
+              +7 (965) 625-08-44 · UTC+3
+            </div>
           </div>
-          <a
-            href="assets/pdf/muhammad_allayarov_devops_resume.pdf"
-            class="btn btn-pdf mb-4"
-            target="_blank"
-          >
-            <i class="fas fa-file-pdf pdf-icon"></i> Download PDF Resume
-          </a>
+          <div class="about-actions">
+            <div class="social-icons d-flex flex-wrap mb-3">
+              <a
+                class="social-icon"
+                href="https://github.com/muhammaduss"
+                target="_blank"
+                ><i class="fab fa-github"></i
+              ></a>
+              <a
+                class="social-icon"
+                href="https://t.me/muhammaduss"
+                target="_blank"
+                ><i class="fab fa-telegram"></i
+              ></a>
+              <a
+                class="social-icon"
+                href="https://vk.com/id379296400"
+                target="_blank"
+                ><i class="fab fa-vk"></i
+              ></a>
+              <a
+                class="social-icon"
+                href="https://www.linkedin.com/in/muhammad-allayarov/"
+                target="_blank"
+                title="LinkedIn"
+                aria-label="LinkedIn"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+              <a
+                class="social-icon"
+                href="https://career.habr.com/muhammaduss"
+                target="_blank"
+                title="Habr"
+                aria-label="Habr"
+                ><i class="fab fa-hive"></i
+              ></a>
+              <a class="social-icon" href="mailto:allayarovmsh@gmail.com"
+                ><i class="fa-solid fa-envelope"></i
+              ></a>
+            </div>
+            <div class="d-flex flex-wrap gap-2">
+              <a
+                href="assets/pdf/resume_m_allayarov_devops.pdf"
+                class="btn btn-pdf"
+                target="_blank"
+              >
+                <i class="fas fa-file-pdf pdf-icon"></i> DevOps Resume (PDF)
+              </a>
+              <a
+                href="assets/pdf/resume_m_allayarov_fullstack.pdf"
+                class="btn btn-pdf"
+                target="_blank"
+              >
+                <i class="fas fa-file-pdf pdf-icon"></i> Full-stack Resume (PDF)
+              </a>
+            </div>
+          </div>
         </div>
       </section>
       <hr class="m-0" />
@@ -172,43 +297,62 @@
       <section class="resume-section" id="skills">
         <div class="resume-section-content">
           <h2 class="mb-5">Skills</h2>
-          <div class="subheading mb-3">DevOps: main speciality</div>
+          <div class="subheading mb-3">Orchestration &amp; Cloud</div>
           <ul class="list-inline dev-icons skill-list">
+            <li class="list-inline-item skill-item">
+              <i class="devicon-kubernetes-plain" title="Kubernetes"></i>
+              <span class="skill-name">Kubernetes</span>
+            </li>
+            <li class="list-inline-item skill-item">
+              <i class="devicon-helm-original" title="Helm"></i>
+              <span class="skill-name">Helm</span>
+            </li>
             <li class="list-inline-item skill-item">
               <i class="devicon-docker-plain" title="Docker"></i>
               <span class="skill-name">Docker</span>
             </li>
             <li class="list-inline-item skill-item">
+              <i class="fab fa-yandex" title="Yandex Cloud"></i>
+              <span class="skill-name">Yandex Cloud</span>
+            </li>
+            <li class="list-inline-item skill-item">
               <i
-                class="devicon-githubactions-plain"
-                title="CI/CD: Github Actions"
+                class="fas fa-hdd"
+                title="Longhorn: distributed block storage for k8s"
               ></i>
-              <span class="skill-name">CI/CD</span>
+              <span class="skill-name">Longhorn</span>
+            </li>
+          </ul>
+
+          <div class="subheading mb-3">CI/CD &amp; GitOps</div>
+          <ul class="list-inline dev-icons skill-list">
+            <li class="list-inline-item skill-item">
+              <i class="devicon-githubactions-plain" title="GitHub Actions"></i>
+              <span class="skill-name">GitHub Actions</span>
             </li>
             <li class="list-inline-item skill-item">
-              <i class="devicon-linux-plain" title="Linux"></i>
-              <span class="skill-name">Linux</span>
+              <i class="devicon-argocd-plain" title="GitOps: ArgoCD"></i>
+              <span class="skill-name">ArgoCD</span>
             </li>
             <li class="list-inline-item skill-item">
-              <i class="devicon-bash-plain" title="Bash"></i>
-              <span class="skill-name">bash</span>
+              <i
+                class="devicon-harbor-plain"
+                title="Harbor: container registry"
+              ></i>
+              <span class="skill-name">Harbor</span>
             </li>
             <li class="list-inline-item skill-item">
-              <i class="devicon-kubernetes-plain" title="Kubernetes"></i>
-              <span class="skill-name">kubernetes</span>
+              <i class="devicon-gitlab-plain" title="GitLab CI"></i>
+              <span class="skill-name">GitLab CI</span>
             </li>
             <li class="list-inline-item skill-item">
-              <i class="devicon-helm-plain" title="Helm"></i>
-              <span class="skill-name">Helm</span>
+              <i class="devicon-git-plain" title="Git"></i>
+              <span class="skill-name">Git</span>
             </li>
-            <li class="list-inline-item skill-item">
-              <i class="devicon-vault-plain" title="Vault"></i>
-              <span class="skill-name">Vault</span>
-            </li>
-            <li class="list-inline-item skill-item">
-              <i class="devicon-nginx-plain" title="nginx"></i>
-              <span class="skill-name">nginx</span>
-            </li>
+          </ul>
+
+          <div class="subheading mb-3">IaC &amp; Scripting</div>
+          <ul class="list-inline dev-icons skill-list">
             <li class="list-inline-item skill-item">
               <i class="devicon-terraform-plain" title="Terraform"></i>
               <span class="skill-name">Terraform</span>
@@ -218,26 +362,117 @@
               <span class="skill-name">Ansible</span>
             </li>
             <li class="list-inline-item skill-item">
-              <i class="devicon-grafana-plain" title="Grafana"></i>
-              <span class="skill-name">Grafana</span>
+              <i class="devicon-bash-plain" title="Bash"></i>
+              <span class="skill-name">Bash</span>
             </li>
-            <li class="list-inline-item skill-item">
-              <i class="devicon-prometheus-plain" title="Prometheus"></i>
-              <span class="skill-name">Prometheus</span>
-            </li>
-            <li class="list-inline-item skill-item">
-              <i class="devicon-argocd-plain" title="GitOps: ArgoCD"></i>
-              <span class="skill-name">ArgoCD</span>
-            </li>
-          </ul>
-          + loki<br /><br />
-
-          <div class="subheading mb-3">Backend: second speciality</div>
-          <ul class="list-inline dev-icons skill-list">
             <li class="list-inline-item skill-item">
               <i class="devicon-python-plain" title="Python"></i>
               <span class="skill-name">Python</span>
             </li>
+            <li class="list-inline-item skill-item">
+              <i class="devicon-go-plain" title="Go"></i>
+              <span class="skill-name">Go</span>
+            </li>
+          </ul>
+
+          <div class="subheading mb-3">Monitoring &amp; Security</div>
+          <ul class="list-inline dev-icons skill-list">
+            <li class="list-inline-item skill-item">
+              <i class="devicon-prometheus-original" title="Prometheus"></i>
+              <span class="skill-name">Prometheus</span>
+            </li>
+            <li class="list-inline-item skill-item">
+              <i class="devicon-grafana-plain" title="Grafana"></i>
+              <span class="skill-name">Grafana</span>
+            </li>
+            <li class="list-inline-item skill-item">
+              <i
+                class="fas fa-bell"
+                title="Alertmanager: alerts from Prometheus"
+              ></i>
+              <span class="skill-name">Alertmanager</span>
+            </li>
+            <li class="list-inline-item skill-item">
+              <i class="fas fa-stream" title="Loki: log aggregation"></i>
+              <span class="skill-name">Loki</span>
+            </li>
+            <li class="list-inline-item skill-item">
+              <i
+                class="fas fa-diagram-project"
+                title="Promtail: log shipping agent"
+              ></i>
+              <span class="skill-name">Promtail</span>
+            </li>
+            <li class="list-inline-item skill-item">
+              <i
+                class="fas fa-chart-line"
+                title="VictoriaMetrics: metrics storage"
+              ></i>
+              <span class="skill-name">VictoriaMetrics</span>
+            </li>
+            <li class="list-inline-item skill-item">
+              <i class="devicon-vault-original" title="HashiCorp Vault"></i>
+              <span class="skill-name">Vault</span>
+            </li>
+            <li class="list-inline-item skill-item">
+              <i
+                class="fas fa-key"
+                title="External Secrets Operator + Reloader"
+              ></i>
+              <span class="skill-name">ESO</span>
+            </li>
+          </ul>
+
+          <div class="subheading mb-3">OS &amp; Networking</div>
+          <ul class="list-inline dev-icons skill-list">
+            <li class="list-inline-item skill-item">
+              <i class="devicon-linux-plain" title="Linux"></i>
+              <span class="skill-name">Linux</span>
+            </li>
+            <li class="list-inline-item skill-item">
+              <i class="devicon-nginx-original" title="nginx"></i>
+              <span class="skill-name">nginx</span>
+            </li>
+          </ul>
+          + TCP/IP, DNS, Ingress, cert-manager<br /><br />
+
+          <div class="subheading mb-3">Data &amp; Messaging</div>
+          <ul class="list-inline dev-icons skill-list">
+            <li class="list-inline-item skill-item">
+              <i class="devicon-postgresql-plain" title="PostgreSQL"></i>
+              <span class="skill-name">PostgreSQL</span>
+            </li>
+            <li class="list-inline-item skill-item">
+              <i class="devicon-sqlite-plain" title="SQLite"></i>
+              <span class="skill-name">SQLite</span>
+            </li>
+            <li class="list-inline-item skill-item">
+              <i class="devicon-redis-plain" title="Redis (Sentinel)"></i>
+              <span class="skill-name">Redis</span>
+            </li>
+            <li class="list-inline-item skill-item">
+              <i class="devicon-mysql-original" title="MySQL"></i>
+              <span class="skill-name">MySQL</span>
+            </li>
+            <li class="list-inline-item skill-item">
+              <i class="devicon-mongodb-plain" title="MongoDB"></i>
+              <span class="skill-name">MongoDB</span>
+            </li>
+            <li class="list-inline-item skill-item">
+              <i class="devicon-rabbitmq-original" title="RabbitMQ"></i>
+              <span class="skill-name">RabbitMQ</span>
+            </li>
+            <li class="list-inline-item skill-item">
+              <i
+                class="fas fa-database"
+                title="MinIO: S3-compatible object storage"
+              ></i>
+              <span class="skill-name">MinIO (S3)</span>
+            </li>
+          </ul>
+
+          <div class="subheading mb-3">Backend</div>
+          <ul class="list-inline dev-icons skill-list">
             <li class="list-inline-item skill-item">
               <i class="devicon-fastapi-plain" title="FastAPI"></i>
               <span class="skill-name">FastAPI</span>
@@ -254,14 +489,6 @@
               <span class="skill-name">DRF</span>
             </li>
             <li class="list-inline-item skill-item">
-              <i class="devicon-postgresql-plain" title="PostgreSQL"></i>
-              <span class="skill-name">PostgreSQL</span>
-            </li>
-            <li class="list-inline-item skill-item">
-              <i class="devicon-sqlite-plain" title="SQLite"></i>
-              <span class="skill-name">SQLite</span>
-            </li>
-            <li class="list-inline-item skill-item">
               <i class="devicon-sqlalchemy-plain" title="SQLAlchemy"></i>
               <span class="skill-name">SQLAlchemy</span>
             </li>
@@ -270,8 +497,11 @@
               <span class="skill-name">Pytest</span>
             </li>
             <li class="list-inline-item skill-item">
-              <i class="devicon-rabbitmq-plain" title="RabbitMQ"></i>
-              <span class="skill-name">RabbitMQ</span>
+              <i
+                class="devicon-selenium-original"
+                title="Selenium: browser automation"
+              ></i>
+              <span class="skill-name">Selenium</span>
             </li>
             <li class="list-inline-item skill-item">
               <i class="devicon-grpc-plain" title="gRPC"></i>
@@ -280,10 +510,10 @@
           </ul>
           + telebot, aiogram<br /><br />
 
-          <div class="subheading mb-3">Frontend: little proficiency</div>
+          <div class="subheading mb-3">Frontend: complementary proficiency</div>
           <ul class="list-inline dev-icons skill-list">
             <li class="list-inline-item skill-item">
-              <i class="devicon-react-plain" title="React"></i>
+              <i class="devicon-react-original" title="React"></i>
               <span class="skill-name">React</span>
             </li>
             <li class="list-inline-item skill-item">
@@ -307,7 +537,7 @@
               <span class="skill-name">TS</span>
             </li>
             <li class="list-inline-item skill-item">
-              <i class="devicon-vite-plain" title="Vite"></i>
+              <i class="devicon-vite-original" title="Vite"></i>
               <span class="skill-name">Vite</span>
             </li>
             <li class="list-inline-item skill-item">
@@ -326,7 +556,7 @@
               <span class="skill-name">git</span>
             </li>
             <li class="list-inline-item skill-item">
-              <i class="devicon-github-plain" title="GitHub"></i>
+              <i class="devicon-github-original" title="GitHub"></i>
               <span class="skill-name">github</span>
             </li>
             <li class="list-inline-item skill-item">
@@ -345,7 +575,7 @@
               <span class="skill-name">trello</span>
             </li>
             <li class="list-inline-item skill-item">
-              <i class="devicon-markdown-plain" title="Markdown"></i>
+              <i class="devicon-markdown-original" title="Markdown"></i>
               <span class="skill-name">markdown</span>
             </li>
             <li class="list-inline-item skill-item">
@@ -353,7 +583,7 @@
               <span class="skill-name">postman</span>
             </li>
             <li class="list-inline-item skill-item">
-              <i class="devicon-confluence-plain" title="Postman"></i>
+              <i class="devicon-confluence-plain" title="Confluence"></i>
               <span class="skill-name">confluence</span>
             </li>
           </ul>
@@ -363,8 +593,12 @@
               <span class="fa-li"><i class="fas fa-check"></i></span>
               Note: some tools I have started to use recently, some are for a
               relatively long time, but I tried to include only those in which I
-              think I have necessary level of proficiency for intern/junior
-              vacancies.
+              think I have necessary level of proficiency for usage at work.
+            </li>
+            <li>
+              <span class="fa-li"><i class="fas fa-check"></i></span>
+              Professional development activities are described in the
+              <a href="#interests">Interests</a> section.
             </li>
           </ul>
         </div>
@@ -375,20 +609,54 @@
       <section class="resume-section" id="experience">
         <div class="resume-section-content">
           <h2 class="mb-5">Experience</h2>
-          <h3 class="mb-5">Commercial</h3>
           <div
             class="d-flex flex-column flex-md-row justify-content-between mb-5"
           >
             <div class="flex-grow-1">
               <h3 class="mb-0">INNOPROG</h3>
               <div class="subheading mb-3">DevOps-engineer</div>
-              <div>
-                Internship practice program. Creating a No-code Telegram
-                MiniApps design platform.
+              <div class="mb-2">
+                Telegram bot &amp; MiniApp constructor platform for small
+                businesses.
               </div>
+              <ul class="fa-ul mb-0">
+                <li>
+                  <span class="fa-li"><i class="fas fa-check"></i></span>
+                  Deployed and maintained two Kubernetes clusters (prod/stage)
+                  from scratch with Ansible; configured networking (Ingress +
+                  cert-manager), RBAC, autoscaling (HPA) and Longhorn
+                  distributed storage.
+                </li>
+                <li>
+                  <span class="fa-li"><i class="fas fa-check"></i></span>
+                  Designed CI/CD pipelines in GitHub Actions, deployed a private
+                  Harbor registry, and migrated 20+ services/infrastructure
+                  components to GitOps (ArgoCD + Helm) — automated rollouts in
+                  ~5 minutes instead of manual deployments.
+                </li>
+                <li>
+                  <span class="fa-li"><i class="fas fa-check"></i></span>
+                  Built the monitoring and logging stack from scratch
+                  (Prometheus, Grafana, Loki, Promtail) with Alertmanager
+                  alerting to Telegram, turning manual incident detection into
+                  automated.
+                </li>
+                <li>
+                  <span class="fa-li"><i class="fas fa-check"></i></span>
+                  Introduced Vault, External Secrets Operator and Reloader for
+                  centralized secret management and automatic rotation; deployed
+                  a private MinIO (S3) storage for service data.
+                </li>
+                <li>
+                  <span class="fa-li"><i class="fas fa-check"></i></span>
+                  Automated PostgreSQL and MongoDB backups with restore tests;
+                  maintained MkDocs documentation and runbooks, participated in
+                  on-call rotations.
+                </li>
+              </ul>
             </div>
             <div class="flex-shrink-0">
-              <span class="text-primary">May 2025 - August 2025</span>
+              <span class="text-primary">May 2025 - June 2026</span>
             </div>
           </div>
           <div
@@ -396,35 +664,19 @@
           >
             <div class="flex-grow-1">
               <h3 class="mb-0">MTS Digital</h3>
-              <div class="subheading mb-3">DevOps-engineer</div>
-              <div>Internship program. Corporate ChatBot support.</div>
+              <div class="subheading mb-3">DevOps-engineer · Intern</div>
+              <div>Corporate ChatBot support.</div>
+              <ul class="fa-ul mb-0">
+                <li>
+                  <span class="fa-li"><i class="fas fa-check"></i></span>
+                  Fixed an authentication failure in GitLab CI when publishing
+                  artifacts; studied k8s manifests and team documentation in
+                  Confluence.
+                </li>
+              </ul>
             </div>
             <div class="flex-shrink-0">
-              <span class="text-primary">April 2025 - April 2025</span>
-            </div>
-          </div>
-
-          <h3 class="mb-5">Non-commercial</h3>
-          <div
-            class="d-flex flex-column flex-md-row justify-content-between mb-3"
-          >
-            <div class="flex-grow-1">
-              <h4 class="mb-0">Projects</h4>
-              <p>
-                Test tasks for a companies and graded projects for university
-              </p>
-            </div>
-          </div>
-          <div
-            class="d-flex flex-column flex-md-row justify-content-between mb-5"
-          >
-            <div class="flex-grow-1">
-              <p>
-                <span><i class="fas fa-check"></i></span>
-                Most of the projects which I worked on with a links to a
-                repositories - you can find in
-                <a href="#projects">Projects</a> section
-              </p>
+              <span class="text-primary">April 2025</span>
             </div>
           </div>
         </div>
@@ -443,9 +695,13 @@
                 Innopolis, Russia | Bachelor's degree
               </div>
               <div>Computer Science - Software Development Track</div>
+              <p>
+                Thesis: research on hybrid horizontal auto-scaling of Kubernetes
+                pods using ML/ILP
+              </p>
             </div>
             <div class="flex-shrink-0">
-              <span class="text-primary">August 2022 - Present</span>
+              <span class="text-primary">August 2022 - June 2026</span>
             </div>
           </div>
           <div class="d-flex flex-column flex-md-row justify-content-between">
@@ -504,30 +760,6 @@
             Graded university project | Software Architecture course<br />Simple
             anonymous messaging platform with messages count<br /><br />
           </p>
-          <p>
-            <b>Wishlist Bot </b
-            ><a
-              href="https://github.com/muhammaduss/wishlist_telegram_bot"
-              target="_blank"
-              ><i class="fab fa-github"></i
-            ></a>
-            -
-            <i>Python · Telebot · SQLite</i><br />
-            Graded university project | Python Course<br />Telegram Bot for
-            creating and storing wishlists.<br /><br />
-          </p>
-          <p>
-            <b>weather-bot </b
-            ><a
-              href="https://github.com/muhammaduss/weather-bot"
-              target="_blank"
-              ><i class="fab fa-github"></i
-            ></a>
-            -
-            <i>Python · aiogram</i><br />
-            Test task for bobr.ai<br />Telegram bot for retrieving weather info
-            from openweathermap and showing to user by command<br /><br />
-          </p>
 
           <h3 class="mb-3">DevOps</h3>
           <p>
@@ -583,92 +815,70 @@
             application that enables users to take quizzes and view statistics
             on their performance.<br /><br />
           </p>
-          <p>
-            <b>SmartStep </b
-            ><a href="https://testtesttesttest.ru" target="_blank"
-              ><i class="fa-solid fa-globe"></i
-            ></a>
-            -
-            <i>SvelteKit · Firebase · Vite · TS</i><br />
-            Pet-project<br />Full-stack online course service where users can
-            register to courses and get assignments from teachers, get grades
-            and statistics<br /><br />
-          </p>
-
-          <h3 class="mb-3">QA</h3>
-          <p>
-            <b>Simple Notes App </b
-            ><a
-              href="https://github.com/TheAnushervon/SQRS_Project-Simple-Notes-App"
-              target="_blank"
-              ><i class="fab fa-github"></i
-            ></a>
-            -
-            <i>Python · Selenium · mutmut · radon · locust</i><br />
-            Graded university project | SQRS course<br />Simple CRUD app with
-            variety of automated testing approaches applied<br /><br />
-          </p>
-          <h3 class="mb-3">Low-level</h3>
-          <p>
-            <b>ZENITH </b
-            ><a
-              href="https://github.com/TheAnushervon/Compilers-ZENITH"
-              target="_blank"
-              ><i class="fab fa-github"></i
-            ></a>
-            -
-            <i>C/C++ · LLVM</i><br />
-            Graded university project | Compilers Construction course<br />Custom
-            compiler written in C++ that leverages the power of the LLVM
-            platform. Many thanks here to
-            <a href="https://github.com/VechkanovVV">Vlad</a> for most of the
-            contribution.<br /><br />
-          </p>
-          <ul class="fa-ul mb-0">
-            <li>
-              <span class="fa-li"><i class="fas fa-check"></i></span>
-              Note: near link to repositories only tools which I used or
-              contributed with shown, not the whole stack of a project if it had
-              team work
-            </li>
-          </ul>
-        </div>
-      </section>
-      <hr class="m-0" />
-      <!-- Interests-->
-      <section class="resume-section" id="interests">
-        <div class="resume-section-content">
-          <h2 class="mb-5">Interests</h2>
-          <p><b>Hobbies</b><br /></p>
-          <ul>
-            <li>
-              Languages:
-              <ul>
-                <li>Russian - C1</li>
-                <li>English - B1/B2</li>
-                <li>Tatar/Arabic/Turkish - A1/A2</li>
-              </ul>
-            </li>
-            <li>Books (technical, non-fiction, classical literature)</li>
-            <li>Geography and economics</li>
-            <li>Active rest: biking and table tennis</li>
-          </ul>
-          <p>
-            <b>Personal efficiency skills</b><br />
-            I like planning and explore things which increases day productivity
-            (one of the best tools which I stick with is improved GTD by
-            A.R.Votyakov)
-          </p>
-          <p class="mb-0">
-            <b>Coding performance</b><br />
-            I enjoy a lot using neovim and minimizing touchpad/mouse in coding
-            workflow. Also see my eng typing
-            <a
-              href="https://monkeytype.com/profile/rollercoaster_"
-              target="_blank"
-              >account</a
-            >
-          </p>
+          <details class="mt-4">
+            <summary>
+              <i class="fas fa-chevron-down me-2"></i>More projects
+            </summary>
+            <p>
+              <b>SmartStep </b>
+              -
+              <i>SvelteKit · Firebase · Vite · TS</i><br />
+              Pet-project<br />Full-stack online course service where users can
+              register to courses and get assignments from teachers, get grades
+              and statistics<br /><br />
+            </p>
+            <p>
+              <b>Simple Notes App </b
+              ><a
+                href="https://github.com/TheAnushervon/SQRS_Project-Simple-Notes-App"
+                target="_blank"
+                ><i class="fab fa-github"></i
+              ></a>
+              -
+              <i>Python · Selenium · mutmut · radon · locust</i><br />
+              Graded university project | SQRS course<br />Simple CRUD app with
+              variety of automated testing approaches applied<br /><br />
+            </p>
+            <p>
+              <b>ZENITH </b
+              ><a
+                href="https://github.com/TheAnushervon/Compilers-ZENITH"
+                target="_blank"
+                ><i class="fab fa-github"></i
+              ></a>
+              -
+              <i>C/C++ · LLVM</i><br />
+              Graded university project | Compilers Construction course<br />Custom
+              compiler written in C++ that leverages the power of the LLVM
+              platform. Many thanks here to
+              <a href="https://github.com/VechkanovVV">Vlad</a> for most of the
+              contribution.<br /><br />
+            </p>
+            <p>
+              <b>Wishlist Bot </b
+              ><a
+                href="https://github.com/muhammaduss/wishlist_telegram_bot"
+                target="_blank"
+                ><i class="fab fa-github"></i
+              ></a>
+              -
+              <i>Python · Telebot · SQLite</i><br />
+              Graded university project | Python Course<br />Telegram Bot for
+              creating and storing wishlists.<br /><br />
+            </p>
+            <p>
+              <b>weather-bot </b
+              ><a
+                href="https://github.com/muhammaduss/weather-bot"
+                target="_blank"
+                ><i class="fab fa-github"></i
+              ></a>
+              -
+              <i>Python · aiogram</i><br />
+              Test task for bobr.ai<br />Telegram bot for retrieving weather
+              info from openweathermap and showing to user by command<br /><br />
+            </p>
+          </details>
         </div>
       </section>
       <hr class="m-0" />
@@ -681,8 +891,46 @@
               <span class="fa-li"
                 ><i class="fas fa-trophy text-warning"></i
               ></span>
-              Prize-winner | backend developer - IKIGAI team, "LETS-HACK"
-              hackathon, case from MTS, 2024, Russia.
+              <strong
+                >"Alfa-Future" | case from Alfa-Bank | October &ndash; November
+                2026, Russia</strong
+              ><br />
+              <span class="text-primary">Finalist, top-10 of 300+ teams</span>
+              | role: full-stack/DevOps | team: Quantum Leap
+              <p>
+                News analytics service for business decisions: agentic pipeline
+                on FastAPI with self-critique and source-verification of
+                statements, on top of a RAG core with hybrid search (BM25 +
+                dense embeddings); OCR pipeline for analytical reports
+                (Tesseract) and a corporate profile enrichment module.
+              </p>
+              <p>
+                Code:
+                <a
+                  class="social-icon"
+                  href="https://github.com/Quantum-Leap-Team/q-leap"
+                  target="_blank"
+                  ><i class="fab fa-github"></i
+                ></a>
+                | Certificate:
+                <a
+                  class="social-icon"
+                  href="https://drive.google.com/file/d/18LVagPMzN7PWAzi7Iq-9JRHsrWdk3UvV"
+                  target="_blank"
+                  ><i class="fa-brands fa-google-drive"></i
+                ></a>
+              </p>
+            </li>
+            <li>
+              <span class="fa-li"
+                ><i class="fas fa-trophy text-warning"></i
+              ></span>
+              <strong
+                >"LETS-HACK" | case from MTS Future Crew | May 2024,
+                Russia</strong
+              ><br />
+              <span class="text-primary">Prize-winner, top-4</span> | role:
+              backend developer | team: IKIGAI
               <p>
                 Code:
                 <a
@@ -704,9 +952,12 @@
               <span class="fa-li"
                 ><i class="fas fa-star text-warning"></i
               ></span>
-              4th place | support - "DeveloperScope" Network Effect Hack Team,
-              "LLM Coding Challenge" hackathon, case from Alpha Insurance, 2025,
-              Russia.
+              <strong
+                >"LLM Coding Challenge" | case from Alfa Insurance | 2025,
+                Russia</strong
+              ><br />
+              <span class="text-primary">4th place</span> | role: support
+              backend engineer | team: DeveloperScope Network Effect Hack
               <p>
                 Code:
                 <a
@@ -720,9 +971,58 @@
           </ul>
         </div>
       </section>
+      <hr class="m-0" />
+      <!-- Interests-->
+      <section class="resume-section" id="interests">
+        <div class="resume-section-content">
+          <h2 class="mb-5">Interests</h2>
+          <h3 class="mb-3">Professional development</h3>
+          <ul class="fa-ul mb-0">
+            <li>
+              <span class="fa-li"
+                ><i class="fas fa-certificate text-warning"></i
+              ></span>
+              Completed the VK Education additional course
+              &laquo;DevOps/SRE-engineer&raquo; (2026): live troubleshooting of
+              Linux systems, networking, SLA/SLO/SLI.
+            </li>
+            <li>
+              <span class="fa-li"
+                ><i class="fas fa-certificate text-warning"></i
+              ></span>
+              Deepening DevSecOps and SRE expertise by solving practical cases
+              on Killercoda, preparing for CNCF certifications (CKA, CKS).
+            </li>
+          </ul>
+          <h3 class="mb-3 mt-4">Hobbies</h3>
+          <ul>
+            <li>
+              Languages:
+              <ul>
+                <li>Uzbek - native</li>
+                <li>Russian - C1</li>
+                <li>English - B2</li>
+                <li>Tatar/Arabic/Turkish - A1/A2</li>
+              </ul>
+            </li>
+            <li>Books (technical, non-fiction, classical literature)</li>
+            <li>Geography and economics</li>
+          </ul>
+          <h3 class="mb-3 mt-4">Personal efficiency &amp; workflow</h3>
+          <p>
+            I like planning and exploring things which increase day productivity
+            (one of the best tools which I stick with is improved GTD by
+            A.R.Votyakov).
+          </p>
+          <p class="mb-0">
+            I enjoy using neovim and minimizing touchpad/mouse in my coding
+            workflow.
+          </p>
+        </div>
+      </section>
     </div>
     <!-- Bootstrap core JS-->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
     <!-- Core theme JS-->
     <script src="js/scripts.js"></script>
   </body>
